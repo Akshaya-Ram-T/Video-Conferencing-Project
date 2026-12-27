@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Generated output
+frontend/build/
+backend/coverage/
+coverage/
+
+# Local/editor/system files
+.DS_Store
+.vscode/
+*.log
+npm-debug.log*
+
+# Personal project notes
+Notes
